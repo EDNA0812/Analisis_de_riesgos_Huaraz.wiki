@@ -1,0 +1,1 @@
+![Mapa de Riesgos de Desastres en Huaraz ](https://github.com/EDNA0812/Analisis_de_riesgos_Huaraz/blob/master/Mapa%20de%20riesgos%20de%20desastres%20de%20Huaraz.jpg?raw=true)
